@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyecto Deportes Caseros - Galería</title>
+  <style>
+    body{font-family: Arial, sans-serif; background:#f7f7f7; color:#222; margin:0; padding:20px; background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><text x="20" y="60" font-size="40" fill="%23dddddd">⚽</text><text x="120" y="140" font-size="40" fill="%23e0e0e0">🏀</text><text x="60" y="180" font-size="40" fill="%23e5e5e5">🏒</text></svg>'); background-size: 60px 60px; }
+    .container{max-width:1000px;margin:0 auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+    h1{text-align:center;margin-bottom:18px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .card{display:flex;gap:12px;align-items:flex-start;background:#fafafa;padding:12px;border-radius:8px;border:1px solid #ececec}
+    .card img{width:220px;height:140px;object-fit:cover;border-radius:6px}
+    .meta{flex:1}
+    .title{font-weight:700;margin:0 0 6px 0}
+    .desc{margin:0;color:#333}
+    @media(max-width:700px){.grid{grid-template-columns:1fr}.card img{width:140px;height:100px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 style="text-align:center;">Galería de arte Libertad. Proyecto “Los 4 reinos” — Sección Deportes</h1>
+    <p style="text-align:center;color:#555;margin-bottom:20px">Fotos tomadas durante los mini juegos. Debajo de cada foto se explica brevemente de qué se trató cada actividad.</p>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="foto1.jpg" alt="Fútbol - niños jugando">
+        <div class="meta">
+          <p class="title">FÚTBOL</p>
+          <p class="desc">El objetivo de este mini juego consistía en un arco de fútbol con latitas colgando; los participantes debían patear la pelota para derribar las latitas y así ganar premios.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="foto2.jpg" alt="Básquet - niños encestando">
+        <div class="meta">
+          <p class="title">BÁSQUET</p>
+          <p class="desc">El objetivo de este mini juego era encestar los 3 tiros que se le daban a cada participante para ganar premios.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="foto3.jpg" alt="Hockey - juego de puntería">
+        <div class="meta">
+          <p class="title">HOCKEY</p>
+          <p class="desc">Con un palo de hockey los participantes debían embocar 3 pelotitas en tres agujeros; dependiendo del agujero, cada uno tenía un puntaje distinto y así se ganaban ciertos premios.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="foto4.jpg" alt="Cuadro de selfie - alumnos sacándose foto">
+        <div class="meta">
+          <p class="title">CUADRO DE SELFIE</p>
+          <p class="desc">Es un marco de selfie donde los alumnos, al finalizar los mini juegos, podían sacarse una foto y llevarla de recuerdo.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</body>
+</html>
+
+
